@@ -2,6 +2,8 @@
 
 A mobile-first nightlife app for **Athens, Ohio**. It shows live bar wait times (staff updates and crowd reports side by side), drink and food deals, events, menus and photo "Vibe Checks" for Court Street and nearby bars.
 
+Live on Vercel · source: github.com/maxmilburn11-code/What-s-The-Move
+
 Built with **Next.js 16 (App Router) · TypeScript · Tailwind CSS v4 · Lucide icons · Supabase (Auth, Postgres, Storage)**. It deploys for free on **Vercel + the Supabase free tier**.
 
 > **It works on first boot.** With no Supabase keys, the app runs in **Demo Mode** using local sample data for all 19 venues, so you can click through everything right away.
