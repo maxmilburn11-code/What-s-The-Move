@@ -1,0 +1,2219 @@
+{
+  "bars": [
+    {
+      "slug": "the-pub",
+      "name": "The Pub",
+      "address": "39 N Court St, Athens, OH 45701",
+      "description": "Classic Court Street hangout with cheap pitchers, pool tables and a late-night grill.",
+      "tags": [
+        "Cheap Drinks",
+        "Sports / Pool",
+        "Late Night Food"
+      ],
+      "music": "TouchTunes / Jukebox",
+      "price_level": "$",
+      "hours": [
+        [
+          "12:00",
+          "02:30"
+        ],
+        [
+          "16:00",
+          "02:30"
+        ],
+        [
+          "16:00",
+          "02:30"
+        ],
+        [
+          "16:00",
+          "02:30"
+        ],
+        [
+          "14:00",
+          "02:30"
+        ],
+        [
+          "12:00",
+          "02:30"
+        ],
+        [
+          "12:00",
+          "02:30"
+        ]
+      ],
+      "staff": {
+        "bucket": 2,
+        "capacity": "Busy",
+        "cover": "Free",
+        "minutesAgo": 12
+      },
+      "deals": [
+        {
+          "title": "$2 Domestic Pints",
+          "category": "Drink Special",
+          "days": [
+            4,
+            5,
+            6
+          ],
+          "time_label": "9 PM–Close",
+          "price": "$2",
+          "details": "Bud Light, Miller Lite, Coors Light pints.",
+          "id": "20000000-0000-4000-8000-010000000001"
+        },
+        {
+          "title": "Wing Night",
+          "category": "Food Special",
+          "days": [
+            2
+          ],
+          "time_label": "All night",
+          "price": "60¢ wings",
+          "details": "Traditional or boneless, any sauce.",
+          "id": "20000000-0000-4000-8000-010000000002"
+        },
+        {
+          "title": "Happy Hour Pitchers",
+          "category": "Drink Special",
+          "days": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "time_label": "Daily 4–7 PM",
+          "price": "$7",
+          "details": "Domestic pitchers.",
+          "id": "20000000-0000-4000-8000-010000000003"
+        }
+      ],
+      "events": [
+        {
+          "title": "8-Ball Pool Tournament",
+          "category": "Pool / Dart Tournament",
+          "dayOffset": 0,
+          "time": "21:00",
+          "cover": "$5 entry",
+          "description": "Double elimination, winner takes the pot.",
+          "id": "30000000-0000-4000-8000-010000000001"
+        },
+        {
+          "title": "Sunday Football Watch Party",
+          "category": "Watch Party",
+          "dayOffset": 2,
+          "time": "13:00",
+          "cover": "Free",
+          "description": "Every game on every screen.",
+          "id": "30000000-0000-4000-8000-010000000002"
+        }
+      ],
+      "menu": [
+        {
+          "category": "Food",
+          "name": "Pub Burger",
+          "price": 9.5,
+          "description": "Half-pound burger, cheddar, fries.",
+          "id": "40000000-0000-4000-8000-010000000001",
+          "sort_order": 0
+        },
+        {
+          "category": "Food",
+          "name": "Loaded Tots",
+          "price": 7,
+          "description": "Cheese, bacon, jalapeños, ranch.",
+          "id": "40000000-0000-4000-8000-010000000002",
+          "sort_order": 1
+        },
+        {
+          "category": "Drinks",
+          "name": "Domestic Pitcher",
+          "price": 9,
+          "description": "Bud Light, Miller Lite or Coors Light.",
+          "id": "40000000-0000-4000-8000-010000000003",
+          "sort_order": 2
+        },
+        {
+          "category": "Drinks",
+          "name": "Long Island",
+          "price": 6,
+          "description": "House pour.",
+          "id": "40000000-0000-4000-8000-010000000004",
+          "sort_order": 3
+        }
+      ],
+      "waits": [
+        {
+          "bucket": 2,
+          "minutesAgo": 8,
+          "id": "50000000-0000-4000-8000-010000000001"
+        },
+        {
+          "bucket": 2,
+          "minutesAgo": 25,
+          "id": "50000000-0000-4000-8000-010000000002"
+        },
+        {
+          "bucket": 1,
+          "minutesAgo": 50,
+          "id": "50000000-0000-4000-8000-010000000003"
+        }
+      ],
+      "vibes": [
+        {
+          "crowd": "Lively",
+          "music": "TouchTunes / Jukebox",
+          "caption": "Pool tourney starting, every table taken 🎱",
+          "minutesAgo": 15,
+          "author": "Jordan",
+          "id": "60000000-0000-4000-8000-010000000001"
+        }
+      ],
+      "id": "10000000-0000-4000-8000-010000000000"
+    },
+    {
+      "slug": "red-brick-tavern",
+      "name": "Red Brick Tavern",
+      "address": "13 W Union St, Athens, OH 45701",
+      "description": "Packed dance floor, strong pours and a DJ every weekend night.",
+      "tags": [
+        "Dance / DJ",
+        "Cheap Drinks"
+      ],
+      "music": "DJ / Dance",
+      "price_level": "$",
+      "hours": [
+        null,
+        null,
+        null,
+        [
+          "20:00",
+          "02:30"
+        ],
+        [
+          "20:00",
+          "02:30"
+        ],
+        [
+          "20:00",
+          "02:30"
+        ],
+        [
+          "20:00",
+          "02:30"
+        ]
+      ],
+      "staff": {
+        "bucket": 3,
+        "capacity": "Packed",
+        "cover": "$5",
+        "minutesAgo": 6
+      },
+      "deals": [
+        {
+          "title": "$3 Wells Before 11",
+          "category": "Drink Special",
+          "days": [
+            4,
+            5,
+            6
+          ],
+          "time_label": "8–11 PM",
+          "price": "$3",
+          "details": "Any well drink.",
+          "id": "20000000-0000-4000-8000-020000000001"
+        },
+        {
+          "title": "No Cover Before 10",
+          "category": "Promo/Cover Deal",
+          "days": [
+            5,
+            6
+          ],
+          "time_label": "Before 10 PM",
+          "price": "Free",
+          "details": "Show up early, skip the cover.",
+          "id": "20000000-0000-4000-8000-020000000002"
+        }
+      ],
+      "events": [
+        {
+          "title": "DJ Kilo — Throwback Night",
+          "category": "DJ Set",
+          "dayOffset": 0,
+          "time": "22:00",
+          "cover": "$5",
+          "description": "2000s and 2010s hits all night.",
+          "id": "30000000-0000-4000-8000-020000000001"
+        },
+        {
+          "title": "DJ Kilo — Saturday Takeover",
+          "category": "DJ Set",
+          "dayOffset": 1,
+          "time": "22:00",
+          "cover": "$5",
+          "description": "Top 40 and house.",
+          "id": "30000000-0000-4000-8000-020000000002"
+        }
+      ],
+      "menu": [
+        {
+          "category": "Drinks",
+          "name": "Well Drink",
+          "price": 4,
+          "description": "Vodka, rum, gin or whiskey.",
+          "id": "40000000-0000-4000-8000-020000000001",
+          "sort_order": 0
+        },
+        {
+          "category": "Drinks",
+          "name": "Red Brick Bomb",
+          "price": 5,
+          "description": "House energy bomb.",
+          "id": "40000000-0000-4000-8000-020000000002",
+          "sort_order": 1
+        },
+        {
+          "category": "Drinks",
+          "name": "White Claw",
+          "price": 4.5,
+          "description": "Assorted flavors.",
+          "id": "40000000-0000-4000-8000-020000000003",
+          "sort_order": 2
+        }
+      ],
+      "waits": [
+        {
+          "bucket": 3,
+          "minutesAgo": 4,
+          "id": "50000000-0000-4000-8000-020000000001"
+        },
+        {
+          "bucket": 4,
+          "minutesAgo": 18,
+          "id": "50000000-0000-4000-8000-020000000002"
+        },
+        {
+          "bucket": 3,
+          "minutesAgo": 33,
+          "id": "50000000-0000-4000-8000-020000000003"
+        },
+        {
+          "bucket": 3,
+          "minutesAgo": 70,
+          "id": "50000000-0000-4000-8000-020000000004"
+        }
+      ],
+      "vibes": [
+        {
+          "crowd": "Packed",
+          "music": "DJ / Dance",
+          "caption": "Line wraps past the corner. Worth it, DJ is going off",
+          "minutesAgo": 10,
+          "author": "Maya",
+          "id": "60000000-0000-4000-8000-020000000001"
+        },
+        {
+          "crowd": "Lively",
+          "music": "DJ / Dance",
+          "caption": "Throwback set hitting 🔥",
+          "minutesAgo": 45,
+          "author": "Chris",
+          "id": "60000000-0000-4000-8000-020000000002"
+        }
+      ],
+      "id": "10000000-0000-4000-8000-020000000000"
+    },
+    {
+      "slug": "the-crystal",
+      "name": "The Crystal",
+      "address": "56 N Court St, Athens, OH 45701",
+      "description": "Uptown staple with a patio up front and dancing in the back.",
+      "tags": [
+        "Dance / DJ",
+        "Patio"
+      ],
+      "music": "DJ / Dance",
+      "price_level": "$$",
+      "hours": [
+        null,
+        null,
+        [
+          "20:00",
+          "02:30"
+        ],
+        [
+          "20:00",
+          "02:30"
+        ],
+        [
+          "20:00",
+          "02:30"
+        ],
+        [
+          "20:00",
+          "02:30"
+        ],
+        [
+          "20:00",
+          "02:30"
+        ]
+      ],
+      "staff": {
+        "bucket": 2,
+        "capacity": "Busy",
+        "cover": "$5",
+        "minutesAgo": 20
+      },
+      "deals": [
+        {
+          "title": "$4 Crystal Lemonade",
+          "category": "Drink Special",
+          "days": [
+            3,
+            4
+          ],
+          "time_label": "All night",
+          "price": "$4",
+          "details": "House vodka lemonade.",
+          "id": "20000000-0000-4000-8000-030000000001"
+        },
+        {
+          "title": "Ladies Free Before 11",
+          "category": "Promo/Cover Deal",
+          "days": [
+            5
+          ],
+          "time_label": "Before 11 PM",
+          "price": "Free",
+          "details": "Free cover before 11.",
+          "id": "20000000-0000-4000-8000-030000000002"
+        }
+      ],
+      "events": [
+        {
+          "title": "Saturday Night Dance Party",
+          "category": "DJ Set",
+          "dayOffset": 1,
+          "time": "22:00",
+          "cover": "$5",
+          "description": "Two rooms, two DJs.",
+          "id": "30000000-0000-4000-8000-030000000001"
+        }
+      ],
+      "menu": [
+        {
+          "category": "Drinks",
+          "name": "Crystal Lemonade",
+          "price": 6,
+          "description": "Vodka, lemonade, splash of cranberry.",
+          "id": "40000000-0000-4000-8000-030000000001",
+          "sort_order": 0
+        },
+        {
+          "category": "Drinks",
+          "name": "Draft Beer",
+          "price": 4,
+          "description": "Rotating domestic and craft.",
+          "id": "40000000-0000-4000-8000-030000000002",
+          "sort_order": 1
+        }
+      ],
+      "waits": [
+        {
+          "bucket": 2,
+          "minutesAgo": 14,
+          "id": "50000000-0000-4000-8000-030000000001"
+        },
+        {
+          "bucket": 3,
+          "minutesAgo": 40,
+          "id": "50000000-0000-4000-8000-030000000002"
+        }
+      ],
+      "vibes": [
+        {
+          "crowd": "Warming Up",
+          "music": "DJ / Dance",
+          "caption": "Patio is chill, back room filling up",
+          "minutesAgo": 30,
+          "author": "Sam",
+          "id": "60000000-0000-4000-8000-030000000001"
+        }
+      ],
+      "id": "10000000-0000-4000-8000-030000000000"
+    },
+    {
+      "slug": "pigskin-bar-grill",
+      "name": "Pigskin Bar & Grill",
+      "address": "38 N Court St, Athens, OH 45701",
+      "description": "Sports bar with wall-to-wall TVs, wings and buckets of beer.",
+      "tags": [
+        "Sports / Pool",
+        "Late Night Food",
+        "Cheap Drinks"
+      ],
+      "music": "Sports",
+      "price_level": "$",
+      "hours": [
+        [
+          "11:00",
+          "02:30"
+        ],
+        [
+          "11:00",
+          "02:30"
+        ],
+        [
+          "11:00",
+          "02:30"
+        ],
+        [
+          "11:00",
+          "02:30"
+        ],
+        [
+          "11:00",
+          "02:30"
+        ],
+        [
+          "11:00",
+          "02:30"
+        ],
+        [
+          "11:00",
+          "02:30"
+        ]
+      ],
+      "staff": {
+        "bucket": 1,
+        "capacity": "Busy",
+        "cover": "Free",
+        "minutesAgo": 35
+      },
+      "deals": [
+        {
+          "title": "Bucket of 5 Domestics",
+          "category": "Drink Special",
+          "days": [
+            0,
+            6
+          ],
+          "time_label": "Game days",
+          "price": "$12",
+          "details": "Five bottles on ice.",
+          "id": "20000000-0000-4000-8000-040000000001"
+        },
+        {
+          "title": "Half-Price Apps",
+          "category": "Food Special",
+          "days": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "time_label": "Daily 4–7 PM",
+          "price": "50% off",
+          "details": "All appetizers.",
+          "id": "20000000-0000-4000-8000-040000000002"
+        }
+      ],
+      "events": [
+        {
+          "title": "Bobcats Basketball Watch Party",
+          "category": "Watch Party",
+          "dayOffset": 1,
+          "time": "19:00",
+          "cover": "Free",
+          "description": "Sound on for the game.",
+          "id": "30000000-0000-4000-8000-040000000001"
+        }
+      ],
+      "menu": [
+        {
+          "category": "Food",
+          "name": "10 Wings",
+          "price": 12,
+          "description": "Buffalo, BBQ, garlic parm or dry rub.",
+          "id": "40000000-0000-4000-8000-040000000001",
+          "sort_order": 0
+        },
+        {
+          "category": "Food",
+          "name": "Pigskin Nachos",
+          "price": 10,
+          "description": "Pulled pork, queso, pico.",
+          "id": "40000000-0000-4000-8000-040000000002",
+          "sort_order": 1
+        },
+        {
+          "category": "Food",
+          "name": "Chicken Tenders",
+          "price": 9,
+          "description": "With fries and two sauces.",
+          "id": "40000000-0000-4000-8000-040000000003",
+          "sort_order": 2
+        },
+        {
+          "category": "Drinks",
+          "name": "Bucket of 5",
+          "price": 15,
+          "description": "Domestic bottles.",
+          "id": "40000000-0000-4000-8000-040000000004",
+          "sort_order": 3
+        }
+      ],
+      "waits": [
+        {
+          "bucket": 1,
+          "minutesAgo": 20,
+          "id": "50000000-0000-4000-8000-040000000001"
+        }
+      ],
+      "vibes": [],
+      "id": "10000000-0000-4000-8000-040000000000"
+    },
+    {
+      "slug": "luckys-sports-tavern",
+      "name": "Lucky's Sports Tavern",
+      "address": "26 W Union St, Athens, OH 45701",
+      "description": "Low-key sports tavern with darts, pool and cheap shots.",
+      "tags": [
+        "Sports / Pool",
+        "Cheap Drinks",
+        "Chill / No Line"
+      ],
+      "music": "Sports",
+      "price_level": "$",
+      "hours": [
+        [
+          "12:00",
+          "02:30"
+        ],
+        [
+          "15:00",
+          "02:30"
+        ],
+        [
+          "15:00",
+          "02:30"
+        ],
+        [
+          "15:00",
+          "02:30"
+        ],
+        [
+          "15:00",
+          "02:30"
+        ],
+        [
+          "12:00",
+          "02:30"
+        ],
+        [
+          "12:00",
+          "02:30"
+        ]
+      ],
+      "staff": {
+        "bucket": 0,
+        "capacity": "Chill",
+        "cover": "Free",
+        "minutesAgo": 25
+      },
+      "deals": [
+        {
+          "title": "$2.50 Fireball Shots",
+          "category": "Drink Special",
+          "days": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "time_label": "Daily",
+          "price": "$2.50",
+          "details": "All day, every day.",
+          "id": "20000000-0000-4000-8000-050000000001"
+        },
+        {
+          "title": "Dart League Night",
+          "category": "Promo/Cover Deal",
+          "days": [
+            3
+          ],
+          "time_label": "8 PM",
+          "price": "$1 off drafts",
+          "details": "For dart league players.",
+          "id": "20000000-0000-4000-8000-050000000002"
+        }
+      ],
+      "events": [
+        {
+          "title": "Steel-Tip Dart Tournament",
+          "category": "Pool / Dart Tournament",
+          "dayOffset": 5,
+          "time": "20:00",
+          "cover": "$10 entry",
+          "description": "Blind draw doubles.",
+          "id": "30000000-0000-4000-8000-050000000001"
+        }
+      ],
+      "menu": [
+        {
+          "category": "Food",
+          "name": "Pretzel Bites",
+          "price": 6,
+          "description": "Beer cheese dip.",
+          "id": "40000000-0000-4000-8000-050000000001",
+          "sort_order": 0
+        },
+        {
+          "category": "Drinks",
+          "name": "Fireball Shot",
+          "price": 2.5,
+          "description": "",
+          "id": "40000000-0000-4000-8000-050000000002",
+          "sort_order": 1
+        },
+        {
+          "category": "Drinks",
+          "name": "Draft Domestic",
+          "price": 3,
+          "description": "16 oz.",
+          "id": "40000000-0000-4000-8000-050000000003",
+          "sort_order": 2
+        }
+      ],
+      "waits": [
+        {
+          "bucket": 0,
+          "minutesAgo": 22,
+          "id": "50000000-0000-4000-8000-050000000001"
+        },
+        {
+          "bucket": 0,
+          "minutesAgo": 55,
+          "id": "50000000-0000-4000-8000-050000000002"
+        }
+      ],
+      "vibes": [
+        {
+          "crowd": "Warming Up",
+          "music": "Sports",
+          "caption": "Open dartboards, no line at all",
+          "minutesAgo": 28,
+          "author": "Tyler",
+          "id": "60000000-0000-4000-8000-050000000001"
+        }
+      ],
+      "id": "10000000-0000-4000-8000-050000000000"
+    },
+    {
+      "slug": "broneys-alumni-grill",
+      "name": "Broney's Alumni Grill",
+      "address": "8 N Court St, Athens, OH 45701",
+      "description": "Alumni favorite for burgers, beers and Bobcats games.",
+      "tags": [
+        "Late Night Food",
+        "Sports / Pool"
+      ],
+      "music": "Sports",
+      "price_level": "$$",
+      "hours": [
+        [
+          "11:00",
+          "00:00"
+        ],
+        [
+          "11:00",
+          "00:00"
+        ],
+        [
+          "11:00",
+          "00:00"
+        ],
+        [
+          "11:00",
+          "00:00"
+        ],
+        [
+          "11:00",
+          "02:00"
+        ],
+        [
+          "11:00",
+          "02:30"
+        ],
+        [
+          "11:00",
+          "02:30"
+        ]
+      ],
+      "staff": null,
+      "deals": [
+        {
+          "title": "Burger & a Beer",
+          "category": "Food Special",
+          "days": [
+            1
+          ],
+          "time_label": "All day",
+          "price": "$10",
+          "details": "Classic burger plus a domestic draft.",
+          "id": "20000000-0000-4000-8000-060000000001"
+        },
+        {
+          "title": "Trivia Tuesday Pitchers",
+          "category": "Drink Special",
+          "days": [
+            2
+          ],
+          "time_label": "8–10 PM",
+          "price": "$8",
+          "details": "Domestic pitchers during trivia.",
+          "id": "20000000-0000-4000-8000-060000000002"
+        }
+      ],
+      "events": [
+        {
+          "title": "Alumni Grill Trivia",
+          "category": "Trivia",
+          "dayOffset": 4,
+          "time": "20:00",
+          "cover": "Free",
+          "description": "Teams up to 6. Prizes for top 3.",
+          "id": "30000000-0000-4000-8000-060000000001"
+        }
+      ],
+      "menu": [
+        {
+          "category": "Food",
+          "name": "Alumni Burger",
+          "price": 11,
+          "description": "Bacon, cheddar, onion ring.",
+          "id": "40000000-0000-4000-8000-060000000001",
+          "sort_order": 0
+        },
+        {
+          "category": "Food",
+          "name": "Philly Cheesesteak",
+          "price": 12,
+          "description": "Peppers, onions, provolone.",
+          "id": "40000000-0000-4000-8000-060000000002",
+          "sort_order": 1
+        },
+        {
+          "category": "Drinks",
+          "name": "Craft Draft",
+          "price": 6,
+          "description": "Rotating Ohio taps.",
+          "id": "40000000-0000-4000-8000-060000000003",
+          "sort_order": 2
+        }
+      ],
+      "waits": [
+        {
+          "bucket": 1,
+          "minutesAgo": 40,
+          "id": "50000000-0000-4000-8000-060000000001"
+        }
+      ],
+      "vibes": [],
+      "id": "10000000-0000-4000-8000-060000000000"
+    },
+    {
+      "slug": "jackie-os-public-house",
+      "name": "Jackie O's Public House",
+      "address": "24 W Union St, Athens, OH 45701",
+      "description": "Athens' own brewpub with house-made beer, a full kitchen and live local bands.",
+      "tags": [
+        "Live Music",
+        "Patio",
+        "Late Night Food"
+      ],
+      "music": "Live Band",
+      "price_level": "$$",
+      "hours": [
+        [
+          "11:00",
+          "00:00"
+        ],
+        [
+          "11:00",
+          "00:00"
+        ],
+        [
+          "11:00",
+          "00:00"
+        ],
+        [
+          "11:00",
+          "00:00"
+        ],
+        [
+          "11:00",
+          "01:00"
+        ],
+        [
+          "11:00",
+          "02:00"
+        ],
+        [
+          "11:00",
+          "02:00"
+        ]
+      ],
+      "staff": {
+        "bucket": 1,
+        "capacity": "Busy",
+        "cover": "$5",
+        "minutesAgo": 15
+      },
+      "deals": [
+        {
+          "title": "House Pint Happy Hour",
+          "category": "Drink Special",
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "time_label": "Daily 4–6 PM",
+          "price": "$4",
+          "details": "Any house draft.",
+          "id": "20000000-0000-4000-8000-070000000001"
+        },
+        {
+          "title": "Pizza & Pint",
+          "category": "Food Special",
+          "days": [
+            3
+          ],
+          "time_label": "All day",
+          "price": "$14",
+          "details": "Personal pizza plus a house pint.",
+          "id": "20000000-0000-4000-8000-070000000002"
+        }
+      ],
+      "events": [
+        {
+          "title": "Live: The Hocking Valley Ramblers",
+          "category": "Live Music",
+          "dayOffset": 0,
+          "time": "21:30",
+          "cover": "$5",
+          "description": "Bluegrass and Americana from local favorites.",
+          "id": "30000000-0000-4000-8000-070000000001"
+        },
+        {
+          "title": "Open Mic Night",
+          "category": "Live Music",
+          "dayOffset": 4,
+          "time": "20:00",
+          "cover": "Free",
+          "description": "Sign up at the bar from 7:30.",
+          "id": "30000000-0000-4000-8000-070000000002"
+        }
+      ],
+      "menu": [
+        {
+          "category": "Food",
+          "name": "Brewpub Burger",
+          "price": 14,
+          "description": "Local beef, smoked gouda, house pickles.",
+          "id": "40000000-0000-4000-8000-070000000001",
+          "sort_order": 0
+        },
+        {
+          "category": "Food",
+          "name": "Wood-Fired Margherita",
+          "price": 13,
+          "description": "San Marzano, fresh mozzarella, basil.",
+          "id": "40000000-0000-4000-8000-070000000002",
+          "sort_order": 1
+        },
+        {
+          "category": "Drinks",
+          "name": "House IPA (pint)",
+          "price": 6,
+          "description": "Brewed down the street.",
+          "id": "40000000-0000-4000-8000-070000000003",
+          "sort_order": 2
+        },
+        {
+          "category": "Drinks",
+          "name": "Flight of 4",
+          "price": 10,
+          "description": "Pick any four house beers.",
+          "id": "40000000-0000-4000-8000-070000000004",
+          "sort_order": 3
+        }
+      ],
+      "waits": [
+        {
+          "bucket": 1,
+          "minutesAgo": 10,
+          "id": "50000000-0000-4000-8000-070000000001"
+        },
+        {
+          "bucket": 2,
+          "minutesAgo": 30,
+          "id": "50000000-0000-4000-8000-070000000002"
+        }
+      ],
+      "vibes": [
+        {
+          "crowd": "Lively",
+          "music": "Live Band",
+          "caption": "Ramblers soundcheck sounds great, grab a table now",
+          "minutesAgo": 20,
+          "author": "Ava",
+          "id": "60000000-0000-4000-8000-070000000001"
+        }
+      ],
+      "id": "10000000-0000-4000-8000-070000000000"
+    },
+    {
+      "slug": "stephens-on-court",
+      "name": "Stephen's on Court",
+      "address": "66 N Court St, Athens, OH 45701",
+      "description": "Relaxed cocktail lounge, good for conversation and a quieter night.",
+      "tags": [
+        "Chill / No Line",
+        "Patio"
+      ],
+      "music": "Chill / Talking",
+      "price_level": "$$",
+      "hours": [
+        null,
+        [
+          "16:00",
+          "00:00"
+        ],
+        [
+          "16:00",
+          "00:00"
+        ],
+        [
+          "16:00",
+          "00:00"
+        ],
+        [
+          "16:00",
+          "01:00"
+        ],
+        [
+          "16:00",
+          "02:00"
+        ],
+        [
+          "16:00",
+          "02:00"
+        ]
+      ],
+      "staff": {
+        "bucket": 0,
+        "capacity": "Chill",
+        "cover": "Free",
+        "minutesAgo": 45
+      },
+      "deals": [
+        {
+          "title": "$6 Signature Cocktails",
+          "category": "Drink Special",
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "time_label": "Daily 4–7 PM",
+          "price": "$6",
+          "details": "Old fashioned, mule or espresso martini.",
+          "id": "20000000-0000-4000-8000-080000000001"
+        }
+      ],
+      "events": [
+        {
+          "title": "Jazz Trio Night",
+          "category": "Live Music",
+          "dayOffset": 6,
+          "time": "20:00",
+          "cover": "Free",
+          "description": "Standards and soft jazz.",
+          "id": "30000000-0000-4000-8000-080000000001"
+        }
+      ],
+      "menu": [
+        {
+          "category": "Drinks",
+          "name": "Old Fashioned",
+          "price": 9,
+          "description": "Bourbon, demerara, bitters.",
+          "id": "40000000-0000-4000-8000-080000000001",
+          "sort_order": 0
+        },
+        {
+          "category": "Drinks",
+          "name": "Espresso Martini",
+          "price": 10,
+          "description": "Vodka, espresso, coffee liqueur.",
+          "id": "40000000-0000-4000-8000-080000000002",
+          "sort_order": 1
+        },
+        {
+          "category": "Food",
+          "name": "Charcuterie Board",
+          "price": 15,
+          "description": "Cured meats, cheeses, crackers.",
+          "id": "40000000-0000-4000-8000-080000000003",
+          "sort_order": 2
+        }
+      ],
+      "waits": [],
+      "vibes": [
+        {
+          "crowd": "Warming Up",
+          "music": "Chill / Talking",
+          "caption": "Actually able to hear each other. Rare.",
+          "minutesAgo": 50,
+          "author": "Priya",
+          "id": "60000000-0000-4000-8000-080000000001"
+        }
+      ],
+      "id": "10000000-0000-4000-8000-080000000000"
+    },
+    {
+      "slug": "el-tenampa",
+      "name": "El Tenampa",
+      "address": "20 S Court St, Athens, OH 45701",
+      "description": "Mexican kitchen and bar with margaritas, tacos and a sunny patio.",
+      "tags": [
+        "Late Night Food",
+        "Cheap Drinks",
+        "Patio"
+      ],
+      "music": "Chill / Talking",
+      "price_level": "$",
+      "hours": [
+        [
+          "11:00",
+          "22:00"
+        ],
+        [
+          "11:00",
+          "22:00"
+        ],
+        [
+          "11:00",
+          "22:00"
+        ],
+        [
+          "11:00",
+          "22:00"
+        ],
+        [
+          "11:00",
+          "23:00"
+        ],
+        [
+          "11:00",
+          "00:00"
+        ],
+        [
+          "11:00",
+          "00:00"
+        ]
+      ],
+      "staff": null,
+      "deals": [
+        {
+          "title": "Taco Tuesday",
+          "category": "Food Special",
+          "days": [
+            2
+          ],
+          "time_label": "All day",
+          "price": "$1.75 tacos",
+          "details": "Street tacos, any meat.",
+          "id": "20000000-0000-4000-8000-090000000001"
+        },
+        {
+          "title": "Jumbo Margaritas",
+          "category": "Drink Special",
+          "days": [
+            4,
+            5
+          ],
+          "time_label": "All day",
+          "price": "$7",
+          "details": "32 oz house margaritas.",
+          "id": "20000000-0000-4000-8000-090000000002"
+        }
+      ],
+      "events": [],
+      "menu": [
+        {
+          "category": "Food",
+          "name": "Street Tacos (3)",
+          "price": 9,
+          "description": "Asada, pastor or chicken.",
+          "id": "40000000-0000-4000-8000-090000000001",
+          "sort_order": 0
+        },
+        {
+          "category": "Food",
+          "name": "Burrito Supreme",
+          "price": 12,
+          "description": "Rice, beans, cheese, sour cream.",
+          "id": "40000000-0000-4000-8000-090000000002",
+          "sort_order": 1
+        },
+        {
+          "category": "Food",
+          "name": "Chips & Queso",
+          "price": 6,
+          "description": "",
+          "id": "40000000-0000-4000-8000-090000000003",
+          "sort_order": 2
+        },
+        {
+          "category": "Drinks",
+          "name": "House Margarita",
+          "price": 6,
+          "description": "Lime, frozen or on the rocks.",
+          "id": "40000000-0000-4000-8000-090000000004",
+          "sort_order": 3
+        }
+      ],
+      "waits": [
+        {
+          "bucket": 0,
+          "minutesAgo": 60,
+          "id": "50000000-0000-4000-8000-090000000001"
+        }
+      ],
+      "vibes": [],
+      "id": "10000000-0000-4000-8000-090000000000"
+    },
+    {
+      "slug": "courtside",
+      "name": "Courtside",
+      "address": "85 N Court St, Athens, OH 45701",
+      "description": "Late-night pizza by the slice with a bar that keeps going till close.",
+      "tags": [
+        "Late Night Food",
+        "Cheap Drinks"
+      ],
+      "music": "TouchTunes / Jukebox",
+      "price_level": "$",
+      "hours": [
+        [
+          "11:00",
+          "03:00"
+        ],
+        [
+          "11:00",
+          "03:00"
+        ],
+        [
+          "11:00",
+          "03:00"
+        ],
+        [
+          "11:00",
+          "03:00"
+        ],
+        [
+          "11:00",
+          "03:00"
+        ],
+        [
+          "11:00",
+          "03:00"
+        ],
+        [
+          "11:00",
+          "03:00"
+        ]
+      ],
+      "staff": {
+        "bucket": 1,
+        "capacity": "Busy",
+        "cover": "Free",
+        "minutesAgo": 30
+      },
+      "deals": [
+        {
+          "title": "$2 Slices After Midnight",
+          "category": "Food Special",
+          "days": [
+            4,
+            5,
+            6
+          ],
+          "time_label": "12–3 AM",
+          "price": "$2",
+          "details": "Cheese or pepperoni.",
+          "id": "20000000-0000-4000-8000-0a0000000001"
+        },
+        {
+          "title": "Pizza + Pitcher",
+          "category": "Food Special",
+          "days": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "time_label": "All night",
+          "price": "$18",
+          "details": "Large one-topping and a domestic pitcher.",
+          "id": "20000000-0000-4000-8000-0a0000000002"
+        }
+      ],
+      "events": [],
+      "menu": [
+        {
+          "category": "Food",
+          "name": "Slice (Cheese)",
+          "price": 3,
+          "description": "",
+          "id": "40000000-0000-4000-8000-0a0000000001",
+          "sort_order": 0
+        },
+        {
+          "category": "Food",
+          "name": "Large 1-Topping",
+          "price": 15,
+          "description": "16 inch.",
+          "id": "40000000-0000-4000-8000-0a0000000002",
+          "sort_order": 1
+        },
+        {
+          "category": "Food",
+          "name": "Breadsticks",
+          "price": 6,
+          "description": "With garlic butter and marinara.",
+          "id": "40000000-0000-4000-8000-0a0000000003",
+          "sort_order": 2
+        },
+        {
+          "category": "Drinks",
+          "name": "Domestic Pitcher",
+          "price": 8,
+          "description": "",
+          "id": "40000000-0000-4000-8000-0a0000000004",
+          "sort_order": 3
+        }
+      ],
+      "waits": [
+        {
+          "bucket": 1,
+          "minutesAgo": 5,
+          "id": "50000000-0000-4000-8000-0a0000000001"
+        }
+      ],
+      "vibes": [],
+      "id": "10000000-0000-4000-8000-0a0000000000"
+    },
+    {
+      "slug": "north-end",
+      "name": "North End",
+      "address": "100 N Court St, Athens, OH 45701",
+      "description": "End-of-Court spot mixing local bands early and DJs late.",
+      "tags": [
+        "Dance / DJ",
+        "Live Music"
+      ],
+      "music": "DJ / Dance",
+      "price_level": "$",
+      "hours": [
+        null,
+        null,
+        [
+          "20:00",
+          "02:30"
+        ],
+        [
+          "20:00",
+          "02:30"
+        ],
+        [
+          "20:00",
+          "02:30"
+        ],
+        [
+          "20:00",
+          "02:30"
+        ],
+        [
+          "20:00",
+          "02:30"
+        ]
+      ],
+      "staff": {
+        "bucket": 0,
+        "capacity": "Busy",
+        "cover": "$5",
+        "minutesAgo": 18
+      },
+      "deals": [
+        {
+          "title": "$1 Off All Drafts",
+          "category": "Drink Special",
+          "days": [
+            2,
+            3,
+            4
+          ],
+          "time_label": "Before 11 PM",
+          "price": "$1 off",
+          "details": "Every draft beer.",
+          "id": "20000000-0000-4000-8000-0b0000000001"
+        }
+      ],
+      "events": [
+        {
+          "title": "Local Band Showcase",
+          "category": "Live Music",
+          "dayOffset": 0,
+          "time": "21:00",
+          "cover": "$5",
+          "description": "Three Athens bands, then DJ till close.",
+          "id": "30000000-0000-4000-8000-0b0000000001"
+        }
+      ],
+      "menu": [
+        {
+          "category": "Drinks",
+          "name": "Draft Beer",
+          "price": 4,
+          "description": "",
+          "id": "40000000-0000-4000-8000-0b0000000001",
+          "sort_order": 0
+        },
+        {
+          "category": "Drinks",
+          "name": "Vodka Red Bull",
+          "price": 7,
+          "description": "",
+          "id": "40000000-0000-4000-8000-0b0000000002",
+          "sort_order": 1
+        }
+      ],
+      "waits": [
+        {
+          "bucket": 3,
+          "minutesAgo": 7,
+          "id": "50000000-0000-4000-8000-0b0000000001"
+        },
+        {
+          "bucket": 2,
+          "minutesAgo": 21,
+          "id": "50000000-0000-4000-8000-0b0000000002"
+        },
+        {
+          "bucket": 3,
+          "minutesAgo": 38,
+          "id": "50000000-0000-4000-8000-0b0000000003"
+        }
+      ],
+      "vibes": [
+        {
+          "crowd": "Packed",
+          "music": "Live Band",
+          "caption": "Bouncer says no wait but the line is out the door lol",
+          "minutesAgo": 9,
+          "author": "Devin",
+          "id": "60000000-0000-4000-8000-0b0000000001"
+        }
+      ],
+      "id": "10000000-0000-4000-8000-0b0000000000"
+    },
+    {
+      "slug": "the-ci",
+      "name": "The CI",
+      "address": "43 N Court St, Athens, OH 45701",
+      "description": "Loud, sweaty and fun. The CI is a go-to for dancing late.",
+      "tags": [
+        "Dance / DJ",
+        "Cheap Drinks"
+      ],
+      "music": "DJ / Dance",
+      "price_level": "$",
+      "hours": [
+        null,
+        null,
+        null,
+        [
+          "21:00",
+          "02:30"
+        ],
+        [
+          "21:00",
+          "02:30"
+        ],
+        [
+          "21:00",
+          "02:30"
+        ],
+        [
+          "21:00",
+          "02:30"
+        ]
+      ],
+      "staff": {
+        "bucket": 4,
+        "capacity": "At Capacity",
+        "cover": "$10",
+        "minutesAgo": 3
+      },
+      "deals": [
+        {
+          "title": "$2 Shot Specials",
+          "category": "Drink Special",
+          "days": [
+            3,
+            4
+          ],
+          "time_label": "9–11 PM",
+          "price": "$2",
+          "details": "Rotating shot of the night.",
+          "id": "20000000-0000-4000-8000-0c0000000001"
+        }
+      ],
+      "events": [
+        {
+          "title": "DJ Night: Club Classics",
+          "category": "DJ Set",
+          "dayOffset": 0,
+          "time": "22:30",
+          "cover": "$10",
+          "description": "Hip-hop and club classics.",
+          "id": "30000000-0000-4000-8000-0c0000000001"
+        }
+      ],
+      "menu": [
+        {
+          "category": "Drinks",
+          "name": "Shot of the Night",
+          "price": 3,
+          "description": "",
+          "id": "40000000-0000-4000-8000-0c0000000001",
+          "sort_order": 0
+        },
+        {
+          "category": "Drinks",
+          "name": "Long Island",
+          "price": 7,
+          "description": "",
+          "id": "40000000-0000-4000-8000-0c0000000002",
+          "sort_order": 1
+        }
+      ],
+      "waits": [
+        {
+          "bucket": 4,
+          "minutesAgo": 6,
+          "id": "50000000-0000-4000-8000-0c0000000001"
+        },
+        {
+          "bucket": 4,
+          "minutesAgo": 16,
+          "id": "50000000-0000-4000-8000-0c0000000002"
+        },
+        {
+          "bucket": 3,
+          "minutesAgo": 29,
+          "id": "50000000-0000-4000-8000-0c0000000003"
+        }
+      ],
+      "vibes": [
+        {
+          "crowd": "Packed",
+          "music": "DJ / Dance",
+          "caption": "At capacity, one in one out. Dance floor is wild",
+          "minutesAgo": 12,
+          "author": "Nia",
+          "id": "60000000-0000-4000-8000-0c0000000001"
+        }
+      ],
+      "id": "10000000-0000-4000-8000-0c0000000000"
+    },
+    {
+      "slug": "smiling-skull-saloon",
+      "name": "Smiling Skull Saloon",
+      "address": "108 W Union St, Athens, OH 45701",
+      "description": "Dive bar legend. Cheap beer, rock on the jukebox and the occasional punk show.",
+      "tags": [
+        "Live Music",
+        "Cheap Drinks",
+        "Chill / No Line"
+      ],
+      "music": "TouchTunes / Jukebox",
+      "price_level": "$",
+      "hours": [
+        [
+          "12:00",
+          "02:30"
+        ],
+        [
+          "12:00",
+          "02:30"
+        ],
+        [
+          "12:00",
+          "02:30"
+        ],
+        [
+          "12:00",
+          "02:30"
+        ],
+        [
+          "12:00",
+          "02:30"
+        ],
+        [
+          "12:00",
+          "02:30"
+        ],
+        [
+          "12:00",
+          "02:30"
+        ]
+      ],
+      "staff": null,
+      "deals": [
+        {
+          "title": "$2.50 PBR Tallboys",
+          "category": "Drink Special",
+          "days": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "time_label": "Daily",
+          "price": "$2.50",
+          "details": "Always.",
+          "id": "20000000-0000-4000-8000-0d0000000001"
+        }
+      ],
+      "events": [
+        {
+          "title": "Punk Night: 3 Bands",
+          "category": "Live Music",
+          "dayOffset": 1,
+          "time": "21:00",
+          "cover": "$5",
+          "description": "Loud. Bring earplugs.",
+          "id": "30000000-0000-4000-8000-0d0000000001"
+        }
+      ],
+      "menu": [
+        {
+          "category": "Drinks",
+          "name": "PBR Tallboy",
+          "price": 2.5,
+          "description": "",
+          "id": "40000000-0000-4000-8000-0d0000000001",
+          "sort_order": 0
+        },
+        {
+          "category": "Drinks",
+          "name": "Whiskey Shot",
+          "price": 4,
+          "description": "House whiskey.",
+          "id": "40000000-0000-4000-8000-0d0000000002",
+          "sort_order": 1
+        }
+      ],
+      "waits": [],
+      "vibes": [],
+      "id": "10000000-0000-4000-8000-0d0000000000"
+    },
+    {
+      "slug": "pawpurrs",
+      "name": "Pawpurrs",
+      "address": "37 N Court St, Athens, OH 45701",
+      "description": "Cozy upstairs bar with acoustic sets and board games.",
+      "tags": [
+        "Live Music",
+        "Chill / No Line"
+      ],
+      "music": "Live Band",
+      "price_level": "$",
+      "hours": [
+        null,
+        [
+          "17:00",
+          "01:00"
+        ],
+        [
+          "17:00",
+          "01:00"
+        ],
+        [
+          "17:00",
+          "01:00"
+        ],
+        [
+          "17:00",
+          "02:00"
+        ],
+        [
+          "17:00",
+          "02:30"
+        ],
+        [
+          "17:00",
+          "02:30"
+        ]
+      ],
+      "staff": {
+        "bucket": 0,
+        "capacity": "Chill",
+        "cover": "Free",
+        "minutesAgo": 50
+      },
+      "deals": [
+        {
+          "title": "Board Game Night",
+          "category": "Promo/Cover Deal",
+          "days": [
+            1
+          ],
+          "time_label": "7 PM",
+          "price": "$1 off ciders",
+          "details": "Bring friends, games provided.",
+          "id": "20000000-0000-4000-8000-0e0000000001"
+        }
+      ],
+      "events": [
+        {
+          "title": "Acoustic Sunday",
+          "category": "Live Music",
+          "dayOffset": 2,
+          "time": "19:00",
+          "cover": "Free",
+          "description": "Singer-songwriters.",
+          "id": "30000000-0000-4000-8000-0e0000000001"
+        }
+      ],
+      "menu": [
+        {
+          "category": "Drinks",
+          "name": "Hard Cider",
+          "price": 5,
+          "description": "",
+          "id": "40000000-0000-4000-8000-0e0000000001",
+          "sort_order": 0
+        },
+        {
+          "category": "Food",
+          "name": "Soft Pretzel",
+          "price": 5,
+          "description": "Honey mustard.",
+          "id": "40000000-0000-4000-8000-0e0000000002",
+          "sort_order": 1
+        }
+      ],
+      "waits": [],
+      "vibes": [],
+      "id": "10000000-0000-4000-8000-0e0000000000"
+    },
+    {
+      "slug": "bobs",
+      "name": "Bobs",
+      "address": "17 W State St, Athens, OH 45701",
+      "description": "No-frills neighborhood bar. Cheap, friendly, never a line.",
+      "tags": [
+        "Cheap Drinks",
+        "Chill / No Line"
+      ],
+      "music": "TouchTunes / Jukebox",
+      "price_level": "$",
+      "hours": [
+        [
+          "14:00",
+          "02:30"
+        ],
+        [
+          "14:00",
+          "02:30"
+        ],
+        [
+          "14:00",
+          "02:30"
+        ],
+        [
+          "14:00",
+          "02:30"
+        ],
+        [
+          "14:00",
+          "02:30"
+        ],
+        [
+          "14:00",
+          "02:30"
+        ],
+        [
+          "14:00",
+          "02:30"
+        ]
+      ],
+      "staff": null,
+      "deals": [
+        {
+          "title": "$1.50 Domestic Cans",
+          "category": "Drink Special",
+          "days": [
+            1,
+            2,
+            3
+          ],
+          "time_label": "All night",
+          "price": "$1.50",
+          "details": "Cheapest beer on the block.",
+          "id": "20000000-0000-4000-8000-0f0000000001"
+        }
+      ],
+      "events": [],
+      "menu": [
+        {
+          "category": "Drinks",
+          "name": "Domestic Can",
+          "price": 2,
+          "description": "",
+          "id": "40000000-0000-4000-8000-0f0000000001",
+          "sort_order": 0
+        }
+      ],
+      "waits": [
+        {
+          "bucket": 0,
+          "minutesAgo": 35,
+          "id": "50000000-0000-4000-8000-0f0000000001"
+        }
+      ],
+      "vibes": [],
+      "id": "10000000-0000-4000-8000-0f0000000000"
+    },
+    {
+      "slug": "the-j-bar",
+      "name": "The J Bar",
+      "address": "29 S Court St, Athens, OH 45701",
+      "description": "Small, dark and loud with a dance floor that fills up after midnight.",
+      "tags": [
+        "Dance / DJ"
+      ],
+      "music": "DJ / Dance",
+      "price_level": "$",
+      "hours": [
+        null,
+        null,
+        null,
+        [
+          "21:00",
+          "02:30"
+        ],
+        [
+          "21:00",
+          "02:30"
+        ],
+        [
+          "21:00",
+          "02:30"
+        ],
+        [
+          "21:00",
+          "02:30"
+        ]
+      ],
+      "staff": {
+        "bucket": 2,
+        "capacity": "Busy",
+        "cover": "$5",
+        "minutesAgo": 40
+      },
+      "deals": [
+        {
+          "title": "$3 Vodka Mixers",
+          "category": "Drink Special",
+          "days": [
+            5,
+            6
+          ],
+          "time_label": "Before midnight",
+          "price": "$3",
+          "details": "Any mixer.",
+          "id": "20000000-0000-4000-8000-100000000001"
+        }
+      ],
+      "events": [
+        {
+          "title": "Latin Night",
+          "category": "DJ Set",
+          "dayOffset": 0,
+          "time": "22:00",
+          "cover": "$5",
+          "description": "Reggaeton, salsa and bachata.",
+          "id": "30000000-0000-4000-8000-100000000001"
+        }
+      ],
+      "menu": [
+        {
+          "category": "Drinks",
+          "name": "Vodka Mixer",
+          "price": 5,
+          "description": "",
+          "id": "40000000-0000-4000-8000-100000000001",
+          "sort_order": 0
+        }
+      ],
+      "waits": [
+        {
+          "bucket": 2,
+          "minutesAgo": 26,
+          "id": "50000000-0000-4000-8000-100000000001"
+        }
+      ],
+      "vibes": [
+        {
+          "crowd": "Lively",
+          "music": "DJ / Dance",
+          "caption": "Latin night is ON",
+          "minutesAgo": 35,
+          "author": "Luis",
+          "id": "60000000-0000-4000-8000-100000000001"
+        }
+      ],
+      "id": "10000000-0000-4000-8000-100000000000"
+    },
+    {
+      "slug": "overhang",
+      "name": "Overhang",
+      "address": "71 N Court St, Athens, OH 45701",
+      "description": "Covered patio bar overlooking Court Street, great for people-watching.",
+      "tags": [
+        "Patio",
+        "Chill / No Line"
+      ],
+      "music": "Chill / Talking",
+      "price_level": "$$",
+      "hours": [
+        [
+          "15:00",
+          "00:00"
+        ],
+        null,
+        [
+          "16:00",
+          "00:00"
+        ],
+        [
+          "16:00",
+          "00:00"
+        ],
+        [
+          "16:00",
+          "02:00"
+        ],
+        [
+          "14:00",
+          "02:30"
+        ],
+        [
+          "14:00",
+          "02:30"
+        ]
+      ],
+      "staff": {
+        "bucket": 1,
+        "capacity": "Busy",
+        "cover": "Free",
+        "minutesAgo": 28
+      },
+      "deals": [
+        {
+          "title": "Patio Pitchers",
+          "category": "Drink Special",
+          "days": [
+            5,
+            6,
+            0
+          ],
+          "time_label": "2–6 PM",
+          "price": "$10",
+          "details": "Craft or domestic.",
+          "id": "20000000-0000-4000-8000-110000000001"
+        },
+        {
+          "title": "Wing Basket + Draft",
+          "category": "Food Special",
+          "days": [
+            4
+          ],
+          "time_label": "All day",
+          "price": "$11",
+          "details": "",
+          "id": "20000000-0000-4000-8000-110000000002"
+        }
+      ],
+      "events": [
+        {
+          "title": "Trivia on the Patio",
+          "category": "Trivia",
+          "dayOffset": 5,
+          "time": "20:00",
+          "cover": "Free",
+          "description": "Heaters on, prizes for first place.",
+          "id": "30000000-0000-4000-8000-110000000001"
+        }
+      ],
+      "menu": [
+        {
+          "category": "Food",
+          "name": "Wing Basket",
+          "price": 10,
+          "description": "8 wings with fries.",
+          "id": "40000000-0000-4000-8000-110000000001",
+          "sort_order": 0
+        },
+        {
+          "category": "Drinks",
+          "name": "Craft Pitcher",
+          "price": 14,
+          "description": "",
+          "id": "40000000-0000-4000-8000-110000000002",
+          "sort_order": 1
+        }
+      ],
+      "waits": [
+        {
+          "bucket": 1,
+          "minutesAgo": 32,
+          "id": "50000000-0000-4000-8000-110000000001"
+        }
+      ],
+      "vibes": [],
+      "id": "10000000-0000-4000-8000-110000000000"
+    },
+    {
+      "slug": "cats-eye",
+      "name": "Cat's Eye",
+      "address": "50 N Court St, Athens, OH 45701",
+      "description": "Intimate live-music room with cheap drinks and local acts.",
+      "tags": [
+        "Live Music",
+        "Chill / No Line"
+      ],
+      "music": "Live Band",
+      "price_level": "$",
+      "hours": [
+        null,
+        null,
+        [
+          "19:00",
+          "02:30"
+        ],
+        [
+          "19:00",
+          "02:30"
+        ],
+        [
+          "19:00",
+          "02:30"
+        ],
+        [
+          "19:00",
+          "02:30"
+        ],
+        [
+          "19:00",
+          "02:30"
+        ]
+      ],
+      "staff": null,
+      "deals": [
+        {
+          "title": "Show Night Drafts",
+          "category": "Drink Special",
+          "days": [
+            4,
+            5,
+            6
+          ],
+          "time_label": "During shows",
+          "price": "$3",
+          "details": "Drafts during live sets.",
+          "id": "20000000-0000-4000-8000-120000000001"
+        }
+      ],
+      "events": [
+        {
+          "title": "Indie Night: The Ridges",
+          "category": "Live Music",
+          "dayOffset": 0,
+          "time": "21:00",
+          "cover": "$3",
+          "description": "Local indie rock.",
+          "id": "30000000-0000-4000-8000-120000000001"
+        }
+      ],
+      "menu": [
+        {
+          "category": "Drinks",
+          "name": "Draft",
+          "price": 4,
+          "description": "",
+          "id": "40000000-0000-4000-8000-120000000001",
+          "sort_order": 0
+        }
+      ],
+      "waits": [],
+      "vibes": [
+        {
+          "crowd": "Warming Up",
+          "music": "Live Band",
+          "caption": "Band setting up, plenty of room",
+          "minutesAgo": 55,
+          "author": "Emma",
+          "id": "60000000-0000-4000-8000-120000000001"
+        }
+      ],
+      "id": "10000000-0000-4000-8000-120000000000"
+    },
+    {
+      "slug": "tonys-tavern",
+      "name": "Tony's Tavern",
+      "address": "7 N Court St, Athens, OH 45701",
+      "description": "Old-school tavern with darts, pool and the best jukebox uptown.",
+      "tags": [
+        "Sports / Pool",
+        "Cheap Drinks",
+        "Chill / No Line"
+      ],
+      "music": "TouchTunes / Jukebox",
+      "price_level": "$",
+      "hours": [
+        [
+          "12:00",
+          "02:30"
+        ],
+        [
+          "12:00",
+          "02:30"
+        ],
+        [
+          "12:00",
+          "02:30"
+        ],
+        [
+          "12:00",
+          "02:30"
+        ],
+        [
+          "12:00",
+          "02:30"
+        ],
+        [
+          "12:00",
+          "02:30"
+        ],
+        [
+          "12:00",
+          "02:30"
+        ]
+      ],
+      "staff": {
+        "bucket": 0,
+        "capacity": "Chill",
+        "cover": "Free",
+        "minutesAgo": 60
+      },
+      "deals": [
+        {
+          "title": "$2 Drafts",
+          "category": "Drink Special",
+          "days": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "time_label": "Daily 4–7 PM",
+          "price": "$2",
+          "details": "Domestic drafts.",
+          "id": "20000000-0000-4000-8000-130000000001"
+        }
+      ],
+      "events": [
+        {
+          "title": "Cornhole & Darts Night",
+          "category": "Pool / Dart Tournament",
+          "dayOffset": 3,
+          "time": "20:00",
+          "cover": "Free",
+          "description": "Walk-ins welcome.",
+          "id": "30000000-0000-4000-8000-130000000001"
+        }
+      ],
+      "menu": [
+        {
+          "category": "Drinks",
+          "name": "Domestic Draft",
+          "price": 3,
+          "description": "",
+          "id": "40000000-0000-4000-8000-130000000001",
+          "sort_order": 0
+        },
+        {
+          "category": "Food",
+          "name": "Hot Dog",
+          "price": 3,
+          "description": "",
+          "id": "40000000-0000-4000-8000-130000000002",
+          "sort_order": 1
+        }
+      ],
+      "waits": [
+        {
+          "bucket": 0,
+          "minutesAgo": 45,
+          "id": "50000000-0000-4000-8000-130000000001"
+        }
+      ],
+      "vibes": [
+        {
+          "crowd": "Dead",
+          "music": "TouchTunes / Jukebox",
+          "caption": "Quiet pregame spot, darts open",
+          "minutesAgo": 140,
+          "author": "Ben",
+          "id": "60000000-0000-4000-8000-130000000001"
+        }
+      ],
+      "id": "10000000-0000-4000-8000-130000000000"
+    }
+  ]
+}
