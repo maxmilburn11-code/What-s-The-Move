@@ -7,7 +7,7 @@ export function TermsModal({ open, onClose, onAgree }: { open: boolean; onClose:
       <div className="space-y-4 text-sm leading-relaxed text-slate-300">
         <p className="text-xs text-slate-500">Last updated for the Athens, OH launch. Class project: not legal advice.</p>
         <div>
-          <h3 className="mb-1 font-semibold text-white">1. Who can use What&apos;s the Move?</h3>
+          <h3 className="mb-1 font-semibold text-white">1. Who can use Bar Crawl</h3>
           <p>You must be at least 18 to create an account. You are responsible for following local laws, including the legal drinking age of 21. Never drink and drive.</p>
         </div>
         <div>

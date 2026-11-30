@@ -25,7 +25,7 @@ export default function SignupPage() {
 
   return (
     <>
-      <PageHeader title="Join the move" subtitle="Know the line before you walk Court Street." />
+      <PageHeader title="Join the crawl" subtitle="Know the line before you walk Court Street." />
       <form
         className="card space-y-4 p-5"
         onSubmit={async (e) => {
@@ -35,7 +35,7 @@ export default function SignupPage() {
           if (password.length < 6) return setError("Password must be at least 6 characters.");
           if (phone.replace(/\D/g, "").length < 10) return setError("Enter a valid 10-digit phone number.");
           setBusy(true);
-          const ok = await run(() => store.signUp({ fullName, email, phone, password, preferences: prefs, agreedTerms: agreed }), "Welcome to What's the Move?");
+          const ok = await run(() => store.signUp({ fullName, email, phone, password, preferences: prefs, agreedTerms: agreed }), "Welcome to Bar Crawl!");
           setBusy(false);
           if (ok) router.push("/");
         }}
@@ -53,7 +53,7 @@ export default function SignupPage() {
           <input type="password" required minLength={6} autoComplete="new-password" value={password} onChange={(e) => setPassword(e.target.value)} className="input" />
         </Field>
         <div>
-          <span className="label">What&apos;s your move? (pick any)</span>
+          <span className="label">What are you into? (pick any)</span>
           <div className="flex flex-wrap gap-1.5">
             {PREFERENCES.map((p) => (
               <Chip key={p} active={prefs.includes(p)} onClick={() => toggle(p)} size="sm" tone="cyan">

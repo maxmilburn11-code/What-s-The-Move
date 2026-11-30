@@ -204,7 +204,7 @@ function BootScreen() {
     <div className="flex min-h-dvh items-center justify-center">
       <div className="text-center">
         <div className="mx-auto mb-3 h-10 w-10 animate-spin rounded-full border-2 border-amber-400 border-t-transparent" />
-        <p className="text-sm text-slate-400">Finding the move…</p>
+        <p className="text-sm text-slate-400">Lining up the crawl…</p>
       </div>
     </div>
   );

@@ -1,11 +1,12 @@
 "use client";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
-import { Bookmark, ChevronRight, FileText, FlaskConical, LogIn, LogOut, Mail, Phone, RotateCcw, ShieldCheck, Store, UserPlus } from "lucide-react";
+import { Bookmark, ChevronRight, FileText, FlaskConical, Loader2, LogIn, LogOut, Mail, Phone, RotateCcw, ShieldCheck, Store, Trash2, UserPlus } from "lucide-react";
 import { useEffect, useState } from "react";
 import { useApp } from "@/components/AppProvider";
 import { TermsModal } from "@/components/TermsModal";
-import { Badge, Chip, PageHeader, Section, cn } from "@/components/ui";
+import { Badge, Chip, Modal, PageHeader, Section, cn } from "@/components/ui";
+import { ConnectionPanel } from "@/components/ConnectionPanel";
 import { PREFERENCES } from "@/lib/constants";
 import { DemoStore, DEMO_ACCOUNTS } from "@/lib/store/demo";
 import { isOpenNow } from "@/lib/time";
@@ -18,6 +19,9 @@ export default function ProfilePage() {
   const router = useRouter();
   const [prefs, setPrefs] = useState<string[]>([]);
   const [terms, setTerms] = useState(false);
+  const [deleteOpen, setDeleteOpen] = useState(false);
+  const [confirmText, setConfirmText] = useState("");
+  const [deleting, setDeleting] = useState(false);
 
   useEffect(() => setPrefs(realProfile?.preferences ?? []), [realProfile?.preferences]);
 
@@ -116,6 +120,10 @@ export default function ProfilePage() {
           </Section>
         </>
       )}
+
+      <Section title="Database connection">
+        <ConnectionPanel />
+      </Section>
 
       {(demoMode || canToggleDemo) && (
         <Section title="Demo & presentation">
@@ -218,10 +226,56 @@ export default function ProfilePage() {
               <LogOut size={16} /> Sign out
             </button>
           )}
+          {profile && (
+            <button
+              onClick={() => setDeleteOpen(true)}
+              className="flex w-full items-center gap-2 px-3.5 py-3 text-sm font-semibold text-rose-400 hover:bg-rose-500/5"
+            >
+              <Trash2 size={16} /> Delete my account
+            </button>
+          )}
         </div>
       </Section>
-      <p className="mt-6 text-center text-[11px] text-slate-600">What&apos;s the Move? · Athens, OH · AIS 4200</p>
+      <p className="mt-6 text-center text-[11px] text-slate-600">Bar Crawl · Athens, OH · AIS 4200</p>
       <TermsModal open={terms} onClose={() => setTerms(false)} />
+      <Modal open={deleteOpen} onClose={() => (setDeleteOpen(false), setConfirmText(""))} title="Delete your account?">
+        <div className="space-y-3 text-sm text-slate-300">
+          <p>This permanently deletes:</p>
+          <ul className="list-disc space-y-1 pl-5 text-slate-400">
+            <li>your login, name, email, phone and preferences</li>
+            <li>your saved bars</li>
+            <li>every Vibe Check and photo you posted</li>
+            <li>your wait-time reports</li>
+          </ul>
+          <p className="font-semibold text-rose-300">This can&apos;t be undone.</p>
+          <label className="block">
+            <span className="label">Type DELETE to confirm</span>
+            <input value={confirmText} onChange={(e) => setConfirmText(e.target.value)} className="input" autoCapitalize="characters" placeholder="DELETE" />
+          </label>
+          <div className="flex gap-2 pt-1">
+            <button className="btn-ghost flex-1" onClick={() => (setDeleteOpen(false), setConfirmText(""))}>
+              Cancel
+            </button>
+            <button
+              className="btn-danger flex-1"
+              disabled={confirmText.trim().toUpperCase() !== "DELETE" || deleting}
+              onClick={async () => {
+                setDeleting(true);
+                setPreviewRole(null);
+                const ok = await run(() => store.deleteAccount(), "Your account was deleted");
+                setDeleting(false);
+                if (ok) {
+                  setDeleteOpen(false);
+                  setConfirmText("");
+                  router.push("/");
+                }
+              }}
+            >
+              {deleting ? <Loader2 size={16} className="animate-spin" /> : <Trash2 size={16} />} Delete forever
+            </button>
+          </div>
+        </div>
+      </Modal>
     </>
   );
 }

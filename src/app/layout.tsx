@@ -8,10 +8,10 @@ const inter = Inter({ subsets: ["latin"], variable: "--font-inter" });
 const display = Space_Grotesk({ subsets: ["latin"], variable: "--font-display" });
 
 export const metadata: Metadata = {
-  title: "What's the Move? · Athens, OH",
+  title: "Bar Crawl · Athens, OH",
   description: "Live bar wait times, deals, events and Vibe Checks for Athens, Ohio nightlife.",
-  applicationName: "What's the Move?",
-  appleWebApp: { capable: true, title: "What's the Move?", statusBarStyle: "black-translucent" },
+  applicationName: "Bar Crawl",
+  appleWebApp: { capable: true, title: "Bar Crawl", statusBarStyle: "black-translucent" },
 };
 
 export const viewport: Viewport = {

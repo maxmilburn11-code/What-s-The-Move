@@ -234,6 +234,15 @@ export class DemoStore implements DataStore {
     this.emit();
   }
 
+  async deleteAccount() {
+    const me = this.requireMe();
+    this.s.users = this.s.users.filter((u) => u.id !== me.id);
+    this.s.data.vibeChecks = this.s.data.vibeChecks.filter((v) => v.user_id !== me.id);
+    this.s.data.waitReports = this.s.data.waitReports.filter((r) => r.user_id !== me.id);
+    this.s.currentUserId = null;
+    this.emit();
+  }
+
   async updateMyProfile(patch: Parameters<DataStore["updateMyProfile"]>[0]) {
     Object.assign(this.requireMe(), patch);
     this.emit();

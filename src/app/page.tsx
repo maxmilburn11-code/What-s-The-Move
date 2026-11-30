@@ -85,7 +85,7 @@ export default function TonightPage() {
       <PageHeader
         title={
           <>
-            What&apos;s the <span className="text-amber-300">Move?</span>
+            Bar <span className="text-amber-300">Crawl</span>
           </>
         }
         subtitle={`Athens, OH · ${DAY_NAMES[night.day]} night · ${openCount} open now`}

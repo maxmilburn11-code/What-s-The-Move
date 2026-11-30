@@ -107,6 +107,21 @@ export class LiveStore implements DataStore {
     await this.sb.auth.signOut();
   }
 
+  async deleteAccount() {
+    const uid = await this.uid();
+    // Remove this user's uploaded photos first (storage files can't be deleted from SQL).
+    const bucket = this.sb.storage.from("vibe-checks");
+    const { data: files } = await bucket.list(uid, { limit: 1000 });
+    if (files?.length) await bucket.remove(files.map((f) => `${uid}/${f.name}`));
+    const { error } = await this.sb.rpc("delete_my_account");
+    if (error) {
+      if (/delete_my_account/.test(error.message) || error.code === "PGRST202")
+        throw new Error("Account deletion isn't set up in the database yet. Re-run supabase/schema.sql in the Supabase SQL Editor, then try again.");
+      throw new Error(error.message);
+    }
+    await this.sb.auth.signOut({ scope: "local" });
+  }
+
   async updateMyProfile(patch: Parameters<DataStore["updateMyProfile"]>[0]) {
     const id = await this.uid();
     check(await this.sb.from("profiles").update(patch).eq("id", id));

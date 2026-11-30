@@ -1,8 +1,8 @@
-# What's the Move? 🍻
+# Bar Crawl 🍻
 
 A mobile-first nightlife app for **Athens, Ohio**. It shows live bar wait times (staff updates and crowd reports side by side), drink and food deals, events, menus and photo "Vibe Checks" for Court Street and nearby bars.
 
-Live on Vercel · source: github.com/maxmilburn11-code/What-s-The-Move
+Source: github.com/maxmilburn11-code/What-s-The-Move
 
 Built with **Next.js 16 (App Router) · TypeScript · Tailwind CSS v4 · Lucide icons · Supabase (Auth, Postgres, Storage)**. It deploys for free on **Vercel + the Supabase free tier**.
 
@@ -71,6 +71,8 @@ NEXT_PUBLIC_FORCE_DEMO=false
 
 4. Restart `npm run dev`. The DEMO MODE bar disappears and the app now reads from and writes to Supabase.
 
+> **Stuck in Demo Mode?** Open **Profile → Database connection**. It shows whether the build received your URL and key, whether Demo Mode is switched on in your browser, and has a **Test connection** button that tells you if the key is wrong or the tables are missing. On Vercel, environment variables only take effect after a **redeploy**. The key may be named either `NEXT_PUBLIC_SUPABASE_ANON_KEY` or `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY`.
+
 > Never put the **service_role** key in this app. Only the public anon key is used, and RLS protects the data.
 
 ### 2.5 Make yourself a Super Admin
@@ -91,7 +93,7 @@ update public.profiles set role = 'super_admin' where email = 'you@example.com';
 2. At <https://vercel.com/new>, import the repository. Vercel auto-detects Next.js, so you don't need to change any build settings.
 3. Under **Environment Variables**, add `NEXT_PUBLIC_SUPABASE_URL` and `NEXT_PUBLIC_SUPABASE_ANON_KEY` (and optionally `NEXT_PUBLIC_FORCE_DEMO`).
 4. Click **Deploy**.
-5. Back in Supabase, go to **Authentication → URL Configuration** and set **Site URL** to your Vercel URL (for example `https://whats-the-move.vercel.app`).
+5. Back in Supabase, go to **Authentication → URL Configuration** and set **Site URL** to your Vercel URL (for example `https://bar-crawl.vercel.app`).
 
 **Demo-only deploy:** deploy without any env vars and the live site runs in Demo Mode. Each visitor gets their own local sample data.
 
@@ -111,7 +113,7 @@ update public.profiles set role = 'super_admin' where email = 'you@example.com';
 | **Bar detail** | Tabs: Overview & Wait · Vibe Checks · Deals & Events · Menu. Also shows weekly hours and recent crowd reports. |
 | **Deals & Events tab** | All deals and events across Athens, filterable by day of week (defaults to tonight) and by category. |
 | **Vibe Feed** | Live chronological photo feed with Live-only, crowd and music filters. |
-| **Accounts** | Sign up with full name, email, phone, preference chips and a required Terms checkbox (the terms open in a modal). Users can edit preferences and save bars. |
+| **Accounts** | Sign up with full name, email, phone, preference chips and a required Terms checkbox (the terms open in a modal). Users can edit preferences, save bars, and **permanently delete their account** (Profile → Delete my account removes their login, profile, posts, photos and reports). |
 | **Manage My Bar** (venue admin) | One-tap wait, capacity and cover updates, plus add/edit/delete for deals, events, menu items and a menu photo. Restricted by RLS to the venue admin's `assigned_bar_id`. |
 | **Platform Admin** (super admin) | Create, edit and delete bars (including weekly hours). Manage any bar's live status, deals, events and menu. Assign or revoke roles and link venue admins to bars. Moderation queue. |
 

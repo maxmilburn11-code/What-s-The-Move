@@ -135,6 +135,8 @@ export interface DataStore {
   signUp(input: SignUpInput): Promise<void>;
   signIn(email: string, password: string): Promise<void>;
   signOut(): Promise<void>;
+  /** Permanently delete the signed-in user's account, profile, posts and reports. */
+  deleteAccount(): Promise<void>;
   updateMyProfile(patch: Partial<Pick<Profile, "full_name" | "phone" | "preferences" | "saved_bar_ids">>): Promise<void>;
   onAuthChange(cb: () => void): () => void;
   // user actions

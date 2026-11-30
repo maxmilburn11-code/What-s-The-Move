@@ -1,5 +1,5 @@
 -- ============================================================================
---  What's the Move? — Supabase schema (idempotent)
+--  Bar Crawl — Supabase schema (idempotent)
 --  Paste this whole file into Supabase Dashboard → SQL Editor → Run.
 --  Safe to re-run: it creates/replaces objects and refreshes seed timestamps
 --  for crowd reports, vibe checks and events without duplicating rows.
@@ -216,6 +216,24 @@ drop trigger if exists on_vibe_flag on public.vibe_flags;
 create trigger on_vibe_flag
   after insert on public.vibe_flags
   for each row execute function public.on_vibe_flag();
+
+-- Let a signed-in user permanently delete their own account. Their profile and
+-- report flags cascade; their Vibe Checks and wait reports are removed too.
+-- (The app deletes their uploaded photos from Storage before calling this.)
+create or replace function public.delete_my_account()
+returns void language plpgsql security definer set search_path = public as $$
+declare uid uuid := auth.uid();
+begin
+  if uid is null then
+    raise exception 'Not signed in';
+  end if;
+  delete from public.vibe_checks  where user_id = uid;
+  delete from public.wait_reports where user_id = uid;
+  delete from auth.users          where id = uid;
+end;
+$$;
+revoke all on function public.delete_my_account() from public, anon;
+grant execute on function public.delete_my_account() to authenticated;
 
 -- ─── Row Level Security ─────────────────────────────────────────────────────
 
