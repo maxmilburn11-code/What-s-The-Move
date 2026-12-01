@@ -306,6 +306,16 @@ create policy "flags: insert own"        on public.vibe_flags for insert to auth
 create policy "flags: read own or admin" on public.vibe_flags for select to authenticated using (user_id = auth.uid() or public.is_super_admin());
 create policy "flags: admin delete"      on public.vibe_flags for delete to authenticated using (public.is_super_admin());
 
+-- ─── Table privileges ────────────────────────────────────────────────────────
+-- Newer Supabase projects no longer grant the API roles access to new tables
+-- automatically ("permission denied for table …"). Grant it explicitly; the
+-- Row Level Security policies above still decide which rows each user can touch.
+grant usage on schema public to anon, authenticated;
+grant select on public.bars, public.deals, public.events, public.menu_items,
+                public.wait_reports, public.vibe_checks to anon;
+grant select, insert, update, delete on all tables in schema public to authenticated;
+grant execute on function public.is_super_admin(), public.my_bar_id(), public.can_manage_bar(uuid) to anon, authenticated;
+
 -- ─── Storage buckets & policies ─────────────────────────────────────────────
 -- vibe-checks: path = <user_id>/<file>.jpg   menus: path = <bar_id>/<file>.jpg
 

@@ -31,7 +31,12 @@ export function AppShell({ children }: { children: ReactNode }) {
             {previewRole && <span className="text-amber-300">· previewing {previewRole.replace("_", " ")}</span>}
           </Link>
         )}
-        {loadError && <div className="bg-rose-500/15 px-4 py-2 text-xs text-rose-200">Couldn&apos;t reach the database: {loadError}</div>}
+        {loadError && (
+          <div className="bg-rose-500/15 px-4 py-2 text-xs text-rose-200">
+            Couldn&apos;t reach the database: {loadError}
+            {/permission denied/i.test(loadError) && " · Re-run the latest supabase/schema.sql in the Supabase SQL Editor."}
+          </div>
+        )}
         <main className="px-4 pb-32">{children}</main>
 
         <nav className="fixed inset-x-0 bottom-0 z-40 mx-auto max-w-md" aria-label="Primary">

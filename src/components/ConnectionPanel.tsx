@@ -31,6 +31,8 @@ export function ConnectionPanel() {
             ? { state: "ok", text: `Connected. Found ${res.count} bars in your database.` }
             : { state: "bad", text: "Connected, but the bars table is empty. Re-run supabase/schema.sql to load the seed data." },
         );
+      } else if (res.error.code === "42501" || /permission denied/i.test(res.error.message ?? "")) {
+        setTest({ state: "bad", text: "Reached Supabase, but the app isn't allowed to read the tables. Re-run the latest supabase/schema.sql (it adds the needed grants)." });
       } else if (res.status === 401 || res.status === 403) {
         setTest({ state: "bad", text: "Supabase rejected the key. Re-copy the anon / publishable key (not the secret key) and redeploy." });
       } else if (res.status === 404 || res.error.code === "PGRST205" || res.error.code === "42P01") {
