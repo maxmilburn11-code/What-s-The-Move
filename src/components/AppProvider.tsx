@@ -69,17 +69,50 @@ export function AppProvider({ children }: { children: ReactNode }) {
   const [loadError, setLoadError] = useState<string | null>(null);
   const [now, setNow] = useState(() => Date.now());
   const [previewRole, setPreviewRoleState] = useState<Role | null>(null);
+  /** Set at boot when a super admin switched this browser into Demo Mode. */
+  const [demoUnlocked, setDemoUnlocked] = useState(false);
   const [toasts, setToasts] = useState<Toast[]>([]);
   const [qp, setQp] = useState<{ open: boolean; barId: string | null }>({ open: false, barId: null });
   const toastId = useRef(0);
 
-  // Pick the backend once on the client (localStorage decides the demo toggle).
+  // Pick the backend once on the client. Without Supabase (or with FORCE_DEMO) the
+  // whole deployment runs on sample data. Otherwise everyone gets live data, and the
+  // browser's Demo Mode toggle is only honored after Supabase confirms the signed-in
+  // account is a super admin.
   useEffect(() => {
-    const toggled = readLS(DEMO_TOGGLE_KEY) === "on";
-    const demo = !isSupabaseConfigured || FORCE_DEMO || toggled;
-    setStore(demo ? new DemoStore() : new LiveStore());
-    const pr = readLS(PREVIEW_KEY);
-    if (demo && (pr === "user" || pr === "venue_admin" || pr === "super_admin")) setPreviewRoleState(pr);
+    let cancelled = false;
+    const applySavedPreview = () => {
+      const pr = readLS(PREVIEW_KEY);
+      if (pr === "user" || pr === "venue_admin" || pr === "super_admin") setPreviewRoleState(pr);
+    };
+    (async () => {
+      if (!isSupabaseConfigured || FORCE_DEMO) {
+        setStore(new DemoStore());
+        applySavedPreview();
+        return;
+      }
+      const live = new LiveStore();
+      let allowDemo = false;
+      if (readLS(DEMO_TOGGLE_KEY) === "on") {
+        try {
+          allowDemo = (await live.getProfile())?.role === "super_admin";
+        } catch {
+          allowDemo = false;
+        }
+        if (!allowDemo) writeLS(DEMO_TOGGLE_KEY, null);
+      }
+      if (cancelled) return;
+      if (allowDemo) {
+        setDemoUnlocked(true);
+        setStore(new DemoStore());
+        applySavedPreview();
+      } else {
+        setStore(live);
+      }
+    })();
+    return () => {
+      cancelled = true;
+    };
   }, []);
 
   const refresh = useCallback(async () => {
@@ -156,8 +189,11 @@ export function AppProvider({ children }: { children: ReactNode }) {
         loadError,
         now,
         demoMode,
-        canToggleDemo: isSupabaseConfigured && !FORCE_DEMO,
+        // Only super admins can switch between live data and Demo Mode. In Demo Mode the
+        // profile belongs to a sample account, so rely on the role verified at boot.
+        canToggleDemo: isSupabaseConfigured && !FORCE_DEMO && (demoMode ? demoUnlocked : realProfile?.role === "super_admin"),
         setDemoMode: (on) => {
+          if (on && realProfile?.role !== "super_admin") return;
           writeLS(DEMO_TOGGLE_KEY, on ? "on" : "off");
           window.location.reload();
         },

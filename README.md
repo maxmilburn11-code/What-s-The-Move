@@ -71,7 +71,7 @@ NEXT_PUBLIC_FORCE_DEMO=false
 
 4. Restart `npm run dev`. The DEMO MODE bar disappears and the app now reads from and writes to Supabase.
 
-> **Stuck in Demo Mode?** Open **Profile → Database connection**. It shows whether the build received your URL and key, whether Demo Mode is switched on in your browser, and has a **Test connection** button that tells you if the key is wrong or the tables are missing. On Vercel, environment variables only take effect after a **redeploy**. The key may be named either `NEXT_PUBLIC_SUPABASE_ANON_KEY` or `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY`.
+> **Stuck in Demo Mode?** Open **Profile → Database connection** (shown while the app is in Demo Mode, and to super admins once it is live). It shows whether the build received your URL and key, whether Demo Mode is switched on in your browser, and has a **Test connection** button that tells you if the key is wrong or the tables are missing. On Vercel, environment variables only take effect after a **redeploy**. The key may be named either `NEXT_PUBLIC_SUPABASE_ANON_KEY` or `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY`.
 
 > Never put the **service_role** key in this app. Only the public anon key is used, and RLS protects the data.
 
@@ -97,7 +97,7 @@ update public.profiles set role = 'super_admin' where email = 'you@example.com';
 
 **Demo-only deploy:** deploy without any env vars and the live site runs in Demo Mode. Each visitor gets their own local sample data.
 
-**Presentation trick:** with Supabase connected, any user can flip **Profile → Demo Mode** to switch to local sample data. You can also set `NEXT_PUBLIC_FORCE_DEMO=true` to lock the whole deployment into Demo Mode.
+**Presentation trick:** with Supabase connected, a **super admin** can flip **Profile → Demo Mode** to switch their own browser to local sample data. Regular users and signed-out visitors always get live data and never see the toggle (or the Database connection panel). The toggle is re-checked against Supabase on every load, so it switches itself off if the account is no longer a super admin. You can also set `NEXT_PUBLIC_FORCE_DEMO=true` to lock the whole deployment into Demo Mode.
 
 ---
 
