@@ -121,9 +121,11 @@ export default function ProfilePage() {
         </>
       )}
 
-      <Section title="Database connection">
-        <ConnectionPanel />
-      </Section>
+      {(demoMode || realProfile?.role === "super_admin") && (
+        <Section title="Database connection">
+          <ConnectionPanel />
+        </Section>
+      )}
 
       {(demoMode || canToggleDemo) && (
         <Section title="Demo & presentation">
